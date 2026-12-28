@@ -1,0 +1,12 @@
+.venv/
+data/
+__pycache__/
+*.egg-info/
+.env
+.venv-train/
+finetune/out/
+!finetune/data/
+# finetune/data/ (synthetic train/eval JSONL) and finetune/model/<run>/adapter are committed; local rebuild outputs are not
+finetune/model/*/merged/
+finetune/model/*/*.gguf
+finetune/model/*/Modelfile

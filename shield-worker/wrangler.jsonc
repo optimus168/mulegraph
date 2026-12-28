@@ -1,0 +1,21 @@
+{
+  "$schema": "../web/node_modules/wrangler/config-schema.json",
+  // Email alerts for the MuleHunter Shield Android app. Deploy from web/: npx wrangler deploy --cwd ../shield-worker
+  "name": "mulehunter-shield",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["alerts@example.com"] }],
+  "kv_namespaces": [{ "binding": "KV", "id": "b3de584bf1ca436e88fc17121121c85f" }],
+  "ratelimits": [
+    { "name": "LIMIT_IP", "namespace_id": "4101", "simple": { "limit": 30, "period": 60 } },
+    { "name": "LIMIT_REG", "namespace_id": "4102", "simple": { "limit": 1, "period": 60 } },
+    { "name": "LIMIT_DEV", "namespace_id": "4103", "simple": { "limit": 8, "period": 60 } },
+    { "name": "LIMIT_EXPLAIN", "namespace_id": "4104", "simple": { "limit": 6, "period": 60 } }
+  ],
+  // Secrets (wrangler secret put): SIGNING_KEY (HMAC key, 32+ chars), APP_KEY (also in the app's shield.properties),
+  // SHIELD_BACKEND_TOKEN (same value as MULEHUNTER_SHIELD_TOKEN in backend/.env; opens only /api/v1/shield/*).
+  "vars": { "FROM_EMAIL": "alerts@example.com", "FROM_NAME": "MuleHunter Shield", "BACKEND_URL": "https://api.example.com" },
+  "observability": { "enabled": true }
+}

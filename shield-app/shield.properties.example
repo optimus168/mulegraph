@@ -1,0 +1,3 @@
+# Copy to shield.properties (git-ignored). Leave appKey empty to run without email alerts and explanations.
+apiUrl=https://mulehunter-shield.axh-832.workers.dev
+appKey=

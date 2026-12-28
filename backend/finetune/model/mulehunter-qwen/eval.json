@@ -1,0 +1,19 @@
+{
+ "mulehunter-qwen": {
+  "examples": 40,
+  "valid_json": 1.0,
+  "fully_verified_first_try": 0.925,
+  "claims_supported": 0.9874476987447699,
+  "claim_kinds": [
+   "activity",
+   "limits",
+   "path",
+   "recipients",
+   "score",
+   "timing",
+   "typology"
+  ],
+  "avg_seconds": 13.921457386016845,
+  "tokens_per_s": 35.59074213721839
+ }
+}

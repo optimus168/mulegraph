@@ -1,0 +1,18 @@
+{
+ "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+ "method": "qlora",
+ "rank": 16,
+ "epochs": 2.0,
+ "train_rows": 829,
+ "minutes": 114.3,
+ "final_eval": {
+  "eval_loss": 0.02053631655871868,
+  "eval_runtime": 44.0833,
+  "eval_samples_per_second": 0.907,
+  "eval_steps_per_second": 0.907,
+  "eval_entropy": 0.0216723621590063,
+  "eval_mean_token_accuracy": 0.9910689681768418,
+  "eval_num_tokens": 3136458.0,
+  "epoch": 2.0
+ }
+}

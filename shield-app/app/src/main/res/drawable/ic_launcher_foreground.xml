@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shield with three linked nodes: the MuleGraph cube network seen from the customer's side. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#1422D3EE" android:strokeColor="#FF22D3EE" android:strokeWidth="3.2"
+        android:pathData="M54,24 L78,33 L78,52 C78,67 67.5,79 54,84 C40.5,79 30,67 30,52 L30,33 Z" />
+    <path android:strokeColor="#FF67E8F9" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M54,44 L42,60 M54,44 L66,60 M42,60 L66,60" />
+    <path android:fillColor="#FF22D3EE" android:pathData="M54,39.5 a4.5,4.5 0 1,1 -0.01,0 Z" />
+    <path android:fillColor="#FFFF3B5C" android:pathData="M42,55.5 a4.5,4.5 0 1,1 -0.01,0 Z" />
+    <path android:fillColor="#FFA78BFA" android:pathData="M66,55.5 a4.5,4.5 0 1,1 -0.01,0 Z" />
+</vector>

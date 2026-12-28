@@ -1,0 +1,5 @@
+# Copy to .dev.vars (git-ignored) for `npx wrangler dev`. Production values are Worker secrets.
+SIGNING_KEY=<random string, at least 32 characters>
+APP_KEY=<shared with the app via shield-app/shield.properties>
+BACKEND_URL=http://127.0.0.1:8080
+SHIELD_BACKEND_TOKEN=<MULEHUNTER_SHIELD_TOKEN from backend/.env>
